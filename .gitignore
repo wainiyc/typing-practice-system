@@ -1,0 +1,37 @@
+# 安装器运行时生成（含数据库凭据 / 安装锁），绝不入库
+src/config.php
+src/install.lock
+config.php
+install.lock
+
+# 导入临时文件与用户数据
+src/uploads/*
+!src/uploads/.htaccess
+!src/uploads/index.html
+uploads/*
+!uploads/.htaccess
+!uploads/index.html
+
+# 部署产物与大文件（快照只记 SHA-256）
+dist/
+*.zip
+
+# PHP / 编辑器 / 系统
+*.log
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 敏感数据模式
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+token*
